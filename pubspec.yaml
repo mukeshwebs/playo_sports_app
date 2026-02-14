@@ -1,0 +1,56 @@
+name: playo_app
+description: "A sports booking and community app for finding games, venues, and players."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.1
+  cached_network_image: ^3.4.1
+  flutter_staggered_grid_view: ^0.7.0
+
+  # State Management
+  provider: ^6.1.5+1
+
+  # Storage
+  shared_preferences: ^2.5.4
+
+  # Utilities
+  intl: ^0.20.2
+  http: ^1.2.0
+  url_launcher: ^6.3.1
+  random_avatar: ^0.0.8
+  confetti: ^0.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+
+  # Fonts
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
